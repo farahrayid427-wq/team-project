@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مَلاذ | دار العطور والزهور الفاخرة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- الهيدر الموحد -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo nav-trigger" data-target="home">مَلاذ<span>MALATH</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-trigger active" data-target="home">الرئيسية</a>
+        <a href="#shop" class="nav-trigger" data-target="shop">التشكيلات</a>
+        <a href="#custom" class="nav-trigger" data-target="custom">صمّم هديتك</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- الصفحة الأولى: الرئيسية -->
+  <main id="home" class="page active-page">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-tag">دار العطور والزهور الطبيعية</span>
+          <h1 class="hero-title">لحظاتٌ تُهدى بالعطر، وتزهر بالورد</h1>
+          <p class="hero-text">
+            في مَلاذ، نجمع بين روائح النيش الفاخرة وتنسيقات الزهور الطبيعية المختارة يومياً لنصنع هدية لا تُنسى تعبّر عن ذوقك.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary nav-trigger" data-target="shop">استكشف التشكيلات</button>
+            <button class="btn btn-outline nav-trigger" data-target="custom">نسّق هديتك بنفسك</button>
+          </div>
+        </div>
+        <div class="hero-image-box">
+          <img src="images/6ba38f0a430774910feebe14201bcc3e.jpg" alt="باقة ورد طبيعي مع عطر فاخر من مَلاذ">
+        </div>
+      </div>
+    </section>
+
+    <section class="features-bar">
+      <div class="container features-grid">
+        <div class="feature-item">
+          <h4>تغليف فاخر</h4>
+          <p>خامات مخملية وشرائط حريرية أنيقة</p>
+        </div>
+        <div class="feature-item">
+          <h4>تنسيق يدوي</h4>
+          <p>كل باقة تُجهز خصيصاً لحظة الطلب</p>
+        </div>
+        <div class="feature-item">
+          <h4>توصيل سريع</h4>
+          <p>وصول آمن مع الحفاظ على نضارة الورد</p>
+        </div>
+        <div class="feature-item">
+          <h4>عطور أصلية</h4>
+          <p>تركيز عالٍ وثبات يدوم طوال اليوم</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="matcher-box">
+          <h2>اختبر ذوقك في ثوانٍ</h2>
+          <p class="muted">اختر الطابع الذي تفضله وسنقترح لك التوليفة المثالية من العطر والورد</p>
+          <div class="matcher-options">
+            <button class="matcher-btn" data-mood="calm">هادي وناعم</button>
+            <button class="matcher-btn" data-mood="luxury">فخم ودافئ</button>
+            <button class="matcher-btn" data-mood="fresh">منعش وصباحي</button>
+          </div>
+          <div class="matcher-result" id="matcherResult">
+            <h3 id="matcherTitle"></h3>
+            <p id="matcherDesc"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الصفحة الثانية: التشكيلات -->
+  <main id="shop" class="page">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>تشكيلات مَلاذ المختارة</h2>
+          <p>تصفّح باقات العطور والزهور الجاهزة أو ابحث عن التوليفة التي تناسب مناسبتك</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">الكل</button>
+            <button class="filter-btn" data-category="combo">عطر + ورد</button>
+            <button class="filter-btn" data-category="perfume">عطور نيش</button>
+            <button class="filter-btn" data-category="flower">زهور طبيعية</button>
+          </div>
+          <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن منتج...">
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-category="combo">
+            <img src="images/p1.jpg" alt="باقة عود ملاذ مع ورد">
+            <div class="product-body">
+              <span class="product-category">عطر + ورد</span>
+              <h3 class="product-title">باقة عود ملاذ</h3>
+              <p class="product-desc">عطر عود فاخر 100 مل مع تنسيق جوري خمري وكريمي.</p>
+              <div class="product-footer">
+                <span class="price">240 ₪</span>
+                <button class="btn btn-outline nav-trigger" data-target="custom">اطلب الآن</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="perfume">
+            <img src="images/p2.jpg" alt="عطر سكون المسك">
+            <div class="product-body">
+              <span class="product-category">عطور نيش</span>
+              <h3 class="product-title">عطر سكون المسك</h3>
+              <p class="product-desc">مزيج هادئ من المسك الأبيض والفانيليا واللافندر.</p>
+              <div class="product-footer">
+                <span class="price">160 ₪</span>
+                <button class="btn btn-outline nav-trigger" data-target="custom">اطلب الآن</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="flower">
+            <img src="images/5a118b1bd24d4d3a6d56a1bd908a241e.jpg" alt="باقة فجر التوليب">
+            <div class="product-body">
+              <span class="product-category">زهور طبيعية</span>
+              <h3 class="product-title">باقة فجر التوليب</h3>
+              <p class="product-desc">توليب طبيعي كريمي مع أغصان خضراء وتغليف سكري.</p>
+              <div class="product-footer">
+                <span class="price">110 ₪</span>
+                <button class="btn btn-outline nav-trigger" data-target="custom">اطلب الآن</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="combo">
+            <img src="images/4de5090189b8f576daef236ac9fca852.jpg" alt="بوكس الأناقة الملكي">
+            <div class="product-body">
+              <span class="product-category">عطر + ورد</span>
+              <h3 class="product-title">بوكس الأناقة الملكي</h3>
+              <p class="product-desc">صندوق هدايا أخضر داكن يضم عطراً شرقياً وزهوراً بيضاء.</p>
+              <div class="product-footer">
+                <span class="price">290 ₪</span>
+                <button class="btn btn-outline nav-trigger" data-target="custom">اطلب الآن</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الصفحة الثالثة: صمّم هديتك وتواصل معنا -->
+  <main id="custom" class="page">
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>صمّم هديتك الخاصة</h2>
+          <p>اختر العطر ونوع الورد ولون التغليف واكتب رسالة إهداء لتصلك كما تتخيلها تماماً</p>
+        </div>
+
+        <div class="custom-grid">
+          <div class="card-panel">
+            <form id="orderForm" novalidate>
+              <div class="form-group">
+                <label for="perfumeSelect">1. اختر العطر</label>
+                <select id="perfumeSelect" class="form-control">
+                  <option value="160">عطر سكون المسك (160 ₪)</option>
+                  <option value="190">عطر عود ملاذ (190 ₪)</option>
+                  <option value="150">عطر برغموت الفجر (150 ₪)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="flowerSelect">2. اختر تنسيق الورد</label>
+                <select id="flowerSelect" class="form-control">
+                  <option value="70">باقة جوري أبيض وبيج (70 ₪)</option>
+                  <option value="90">باقة روز خمري فاخر (90 ₪)</option>
+                  <option value="110">توليب طبيعي مع يوكالبتوس (110 ₪)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="wrapSelect">3. اختر التغليف</label>
+                <select id="wrapSelect" class="form-control">
+                  <option value="20">ورق كرافت سكري وشريط ذهبي (20 ₪)</option>
+                  <option value="45">صندوق مخملي أخضر زمردي (45 ₪)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="cardMessage">4. رسالة بطاقة الإهداء</label>
+                <textarea id="cardMessage" rows="3" class="form-control" placeholder="اكتب جملة لطيفة..."></textarea>
+              </div>
+
+              <hr class="divider">
+
+              <div class="form-group">
+                <label for="fullName">الاسم الكامل *</label>
+                <input type="text" id="fullName" class="form-control" placeholder="مثال: سارة أحمد">
+                <span class="error-msg" id="nameError">الرجاء إدخال الاسم الكامل (3 أحرف على الأقل).</span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">رقم الجوال *</label>
+                <input type="tel" id="phone" class="form-control" placeholder="059xxxxxxx">
+                <span class="error-msg" id="phoneError">الرجاء إدخال رقم جوال صحيح.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary full-width">تأكيد طلب الهدية</button>
+              <div class="success-msg" id="successMsg">تم استلام طلبك بنجاح! سيتواصل معك فريق مَلاذ لتأكيد التوصيل.</div>
+            </form>
+          </div>
+
+          <div class="card-panel">
+            <div class="gift-preview">
+              <h3>معاينة هديتك</h3>
+              <p id="previewSummary" class="muted"></p>
+              <div class="total-price" id="totalPrice">0 ₪</div>
+              <div class="card-note-box" id="previewNote">اكتب رسالتك هنا لتظهر على بطاقة الإهداء...</div>
+            </div>
+            <img src="images/30e0bf0f6bd9eaecbb730160264d0fb3 (2).jpg" alt="ورشة تنسيق العطور والزهور في مَلاذ" class="story-img">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- الفوتر الموحد -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>مَلاذ | MALATH</h4>
+          <p>متجر متخصص في دمج العطور الفاخرة بالزهور الطبيعية لتقديم تجربة إهداء استثنائية.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <a href="#home" class="nav-trigger" data-target="home">الرئيسية</a>
+          <a href="#shop" class="nav-trigger" data-target="shop">التشكيلات</a>
+          <a href="#custom" class="nav-trigger" data-target="custom">صمّم هديتك وتواصل معنا</a>
+        </div>
+        <div>
+          <h4>تواصل معنا</h4>
+          <p>البريد: info@malath-store.com</p>
+          <p>الهاتف: 059-000-0000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 مَلاذ للعطور والزهور — جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
